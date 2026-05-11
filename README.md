@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Google Sheets Integration with n8n (OAuth2 Documentation)
 
 ## Purpose
